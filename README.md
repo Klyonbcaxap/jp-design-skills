@@ -4,6 +4,8 @@ Three reusable skills for Japanese slides, print materials and web typography. I
 
 日本語のスライド、配布資料、Webページを作るためのスキル集です。「この図は何を数えたのか」「印刷したら見出しだけ前のページに残った」といった制作中の指摘を、次の資料でも使える手順にしました。
 
+[紹介ページ](https://hikaru-sainou.com/jp-design-skills/)では、古本市の案内文を例に、情報の並べ方を比較できます。
+
 **ClaudeとCanvaで始める方は、[5分の導入ガイド](guides/claude-projects-and-canva.md)へ。** プログラムのインストールは不要です。
 
 |作るもの|使うスキル|最初に試すこと|
@@ -20,7 +22,7 @@ Three reusable skills for Japanese slides, print materials and web typography. I
 
 ### スキル対応の開発環境
 
-リポジトリ名は仮称です。以下のリモート取得例は公開後に使えます。名前が変わったら読み替えてください。
+`Klyonbcaxap/jp-design-skills`から使いたいスキルを選んで導入できます。
 
 ```sh
 npx skills add Klyonbcaxap/jp-design-skills
