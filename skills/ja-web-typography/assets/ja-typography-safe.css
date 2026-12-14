@@ -1,0 +1,11 @@
+:where(p, li, dd, blockquote, figcaption, td, h1, h2, h3, h4, h5, h6):where(:lang(ja)) {
+  line-break: strict;
+  overflow-wrap: break-word;
+  word-break: auto-phrase;
+  text-spacing-trim: trim-start;
+  text-autospace: normal;
+  text-wrap: pretty;
+}
+:where(h1, h2, h3, h4, h5, h6):where(:lang(ja)) {
+  text-wrap: balance;
+}

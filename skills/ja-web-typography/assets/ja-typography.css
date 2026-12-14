@@ -1,0 +1,31 @@
+:root {
+  --ja-measure: 39em;
+  --ja-sans: "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif;
+  --ja-serif: "Yu Mincho", "Noto Serif CJK JP", serif;
+}
+body:lang(ja) {
+  font-family: var(--ja-sans);
+  line-height: 1.8;
+  letter-spacing: 0.03em;
+  line-break: strict;
+  overflow-wrap: break-word;
+  word-break: normal;
+  word-break: auto-phrase;
+  text-spacing-trim: trim-start;
+  text-autospace: normal;
+  text-wrap: pretty;
+}
+:where(main, article) p:lang(ja) {
+  max-width: var(--ja-measure);
+}
+:where(h1, h2, h3, h4, h5, h6):lang(ja) {
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+  font-feature-settings: "palt";
+  text-wrap: balance;
+}
+:where(code, pre, kbd, samp) {
+  letter-spacing: normal;
+  word-break: normal;
+  font-feature-settings: normal;
+}
